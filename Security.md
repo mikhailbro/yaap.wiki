@@ -1,4 +1,4 @@
-# General Requirements
+# General
 - API Security purely relies on OAuth 2.0
 - Roles must be part of the Access Token
 - yaap provides an embedded OAuth 2.0 Authorization Server but is compatible with any other AS as long as the Access Token (JWT) follows the definition below
