@@ -1,1 +1,2 @@
-Welcome to the yaap wiki!
+# Welcome to the yaap wiki!
+Check out the subpages for further information...
