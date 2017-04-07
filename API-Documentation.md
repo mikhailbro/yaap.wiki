@@ -1,5 +1,5 @@
 # Resource Model
-<insert diagram here>
+*insert diagram here*
 
 ## apis
 tbd
