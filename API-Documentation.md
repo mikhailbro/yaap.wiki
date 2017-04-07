@@ -1,5 +1,9 @@
 # Resource Model
+<insert diagram here>
+
+## apis
 tbd
-# Security
-## OAuth 2.0
+## clients
+tbd
+## tenants
 tbd
